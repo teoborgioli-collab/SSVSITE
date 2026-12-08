@@ -12,7 +12,6 @@
       "badge": "",
       "title": "Legal notice",
       "intro": "",
-      "image": "",
       "imageAlt": "",
       "color": "white",
       "_template": "pageHeader"
@@ -21,7 +20,7 @@
       "enabled": true,
       "badge": "",
       "heading": "",
-      "body": "**The legally binding version of the legal notice (Impressum) is the [German one](/impressum).**\n\n## Information according to § 5 DDG\n\nSSV Potsdamer Str. e.V.\n\nPotsdamer Straße 63, 10785 Berlin, Germany\n\n## Represented by\n\nThe board:\n\nMatteo Borgioli (Chair)\n\nVartan Arabi (Deputy Chair)\n\nMia Gonzalez Hofmann (Treasurer)\n\nGioele Mastroianni (Deputy Treasurer)\n\n## Contact\n\nEmail: [info@ssvpotsdamerstr.de](mailto:info@ssvpotsdamerstr.de)\n\n## Register entry\n\nRegistered in the register of associations (Vereinsregister)\n\nRegister court: Amtsgericht Charlottenburg\n\nRegister number: VR 41632\n\n## Responsible for content according to § 18 (2) MStV\n\nMatteo Borgioli, address as above\n",
+      "body": "*This is a translation for convenience. The German version is legally binding.*\n\n## Information pursuant to § 5 DDG (German Digital Services Act)\n\nSSV Potsdamer str. e.V.\n\nPotsdamer Straße 63, 10785 Berlin, Germany\n\n## Represented by\n\nThe board:\n\n* Matteo Borgioli (Chair)\n* Vartan Arabian (Deputy Chair)\n* Mia Gonzalez Hofmann (Treasurer)\n* Gioele Mastroianni (Deputy Treasurer)\n\nThe association is represented in and out of court by a majority of the board members.\n\n## Contact\n\nEmail: [info@ssvpotsdamerstr.de](mailto:info@ssvpotsdamerstr.de)\n\nContact form: [ssvpotsdamerstr.de/en/kontakt](/en/kontakt)\n\n## Register entry\n\nRegistered in the register of associations (Vereinsregister)\n\nRegister court: Amtsgericht Charlottenburg (Berlin)\n\nRegister number: VR 41632 B\n\n## Responsible for content pursuant to § 18 (2) MStV\n\nMatteo Borgioli, Potsdamer Straße 63, 10785 Berlin, Germany\n\n## Liability for content\n\nThe content of this website is created by volunteers and with care. Even so, we cannot guarantee that it is correct, complete or up to date. Under general law we are responsible for our own content. We are not obliged to monitor third-party information that we only transmit or store. As soon as we become aware of an infringement, we will remove the content concerned without delay.\n\n## Liability for links\n\nOur website contains links to external sites (e.g. Instagram). We have no control over their content; the respective provider is responsible for it. No infringements were apparent when the links were set. If we become aware of any infringement, we will remove the link without delay.\n\n## Copyright\n\nUnless stated otherwise, texts, photos and graphics on this website come from SSV Potsdamer str. e.V. or are used with the permission of the rights holders. Any use beyond the limits of the law requires our consent.\n",
       "width": "narrow",
       "color": "white",
       "_template": "richText"
