@@ -30,6 +30,10 @@
       "href": "/wohnheim"
     },
     {
+      "label": "Mitmachen",
+      "href": "/mitmachen"
+    },
+    {
       "label": "FAQ",
       "href": "/faq"
     },
@@ -38,7 +42,7 @@
       "href": "/kontakt"
     },
     {
-      "label": "Unterstützen",
+      "label": "Mitglieder",
       "href": "/spenden"
     }
   ],
@@ -79,6 +83,10 @@
           {
             "label": "Mitmachen",
             "href": "/mitmachen"
+          },
+          {
+            "label": "Mitglieder",
+            "href": "/spenden"
           },
           {
             "label": "FAQ",

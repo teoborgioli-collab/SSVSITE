@@ -19,7 +19,7 @@ const list = upcoming.slice(0, count + 2);
       {block.buttonLabel && block.buttonHref && <Button href={block.buttonHref} variant="outline" arrow class="mb-10 md:mb-14">{block.buttonLabel}</Button>}
     </div>
     <ul class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3" data-upcoming-list>
-      {list.map((event, i) => <li class={i >= count ? 'hidden' : ''} data-event-item><EventCard event={event} labels={labels} lang={lang} tone={['blue', 'lime', 'ink'][i % 3]} /></li>)}
+      {list.map((event, i) => <li class={i >= count ? 'hidden' : ''} data-event-item><EventCard event={event} labels={labels} lang={lang} tone={(['blue', 'lime', 'ink'] as const)[i % 3]} /></li>)}
     </ul>
     <p class={`text-lg font-medium ${list.length ? 'hidden' : ''}`} data-empty>{block.emptyText || labels.noEvents}</p>
   </div>
