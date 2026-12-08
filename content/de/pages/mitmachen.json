@@ -48,8 +48,8 @@
     {
       "enabled": true,
       "badge": "",
-      "heading": "DU WILLST MITGLIED WERDEN?",
-      "body": "BESUCHE EINE SITZUNG ODER FINDE UNS BEI EVENTS\n\nFILL OUT \n\n[THE FORM](https://member.ssvpotsdamerstr.de/)\n",
+      "heading": "Du willst Mitglied werden?",
+      "body": "Besuche eine Sitzung oder sprich uns bei einer Veranstaltung an.\n\nOder melde dich direkt online an: **[Zum Anmeldeformular](https://member.ssvpotsdamerstr.de/)**\n\nDu bist schon Mitglied? Im **[Mitgliederportal](https://member.ssvpotsdamerstr.de/mitglied)** findest du Dokumente und deine Mitgliedsdaten.\n",
       "width": "narrow",
       "color": "white",
       "_template": "richText"

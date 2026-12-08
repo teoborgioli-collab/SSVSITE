@@ -1,6 +1,31 @@
 {
-  "title": "Unterstützen",
+  "title": "Unterstützen & Mitglieder",
   "blocks": [
+    {
+      "enabled": true,
+      "badge": "MITGLIEDER",
+      "heading": "Mitgliederbereich",
+      "intro": "Im Mitgliederbereich findest du Dokumente, deine Mitgliedsdaten und weitere Infos für Mitglieder.",
+      "cards": [
+        {
+          "title": "Schon Mitglied?",
+          "text": "Melde dich im Mitgliederbereich an – dort findest du Dokumente und alles Weitere rund um deine Mitgliedschaft.",
+          "icon": "book-open",
+          "accent": "lime",
+          "href": "https://member.ssvpotsdamerstr.de/mitglied"
+        },
+        {
+          "title": "Noch kein Mitglied?",
+          "text": "Werde Mitglied im SSV Potsdamer Straße und gestalte das Leben im Wohnheim mit.",
+          "icon": "hand-heart",
+          "accent": "blue",
+          "href": "https://member.ssvpotsdamerstr.de/"
+        }
+      ],
+      "style": "light",
+      "columns": "2",
+      "_template": "features"
+    },
     {
       "enabled": true,
       "badge": "UNTERSTÜTZEN",
@@ -13,8 +38,8 @@
     {
       "enabled": true,
       "badge": "KONTAKT",
-      "heading": "Du möchtest uns unterstützen?",
-      "text": "Schreib uns. Wir senden dir die aktuellen, offiziell bestätigten Möglichkeiten für eine Spende.",
+      "heading": "Fragen zur Mitgliedschaft oder zu Spenden?",
+      "text": "Schreib uns – wir helfen dir gern weiter.",
       "buttons": [
         {
           "label": "Kontakt aufnehmen",
@@ -22,7 +47,7 @@
           "variant": "primary"
         },
         {
-          "label": "Hier anmelden",
+          "label": "Mitglied werden",
           "href": "https://member.ssvpotsdamerstr.de/",
           "variant": "primary"
         }

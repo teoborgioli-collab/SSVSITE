@@ -3,6 +3,7 @@
   "framework": "astro",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "regions": ["fra1"],
   "rewrites": [
     { "source": "/api/tina/:path*", "destination": "/api/tina?__route=:path*" },
     { "source": "/admin", "destination": "/admin/index.html" },

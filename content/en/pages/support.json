@@ -1,5 +1,5 @@
 {
-  "title": "Support",
+  "title": "Support & Members",
   "dePage": "content/de/pages/spenden.json",
   "hideFromSitemap": false,
   "seo": {
@@ -7,6 +7,31 @@
     "description": "Support community projects of SSV Potsdamer Straße."
   },
   "blocks": [
+    {
+      "enabled": true,
+      "badge": "MEMBERS",
+      "heading": "Members' area",
+      "intro": "In the members' area you'll find documents, your membership details and more information for members.",
+      "cards": [
+        {
+          "title": "Already a member?",
+          "text": "Log in to the members' area – that's where you'll find documents and everything else about your membership.",
+          "icon": "book-open",
+          "accent": "lime",
+          "href": "https://member.ssvpotsdamerstr.de/mitglied"
+        },
+        {
+          "title": "Not a member yet?",
+          "text": "Become a member of SSV Potsdamer Straße and help shape life in the residence.",
+          "icon": "hand-heart",
+          "accent": "blue",
+          "href": "https://member.ssvpotsdamerstr.de/"
+        }
+      ],
+      "style": "light",
+      "columns": "2",
+      "_template": "features"
+    },
     {
       "enabled": true,
       "badge": "SUPPORT",
@@ -19,8 +44,8 @@
     {
       "enabled": true,
       "badge": "CONTACT",
-      "heading": "Would you like to support us?",
-      "text": "Write to us. We'll send you the current, officially confirmed ways to donate.",
+      "heading": "Questions about membership or donations?",
+      "text": "Write to us – we're happy to help.",
       "buttons": [
         {
           "label": "Get in touch",
@@ -28,7 +53,7 @@
           "variant": "primary"
         },
         {
-          "label": "Sign up here",
+          "label": "Become a member",
           "href": "https://member.ssvpotsdamerstr.de/",
           "variant": "primary"
         }

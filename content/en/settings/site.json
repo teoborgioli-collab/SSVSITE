@@ -18,6 +18,10 @@
       "href": "/en/residence"
     },
     {
+      "label": "Get involved",
+      "href": "/en/get-involved"
+    },
+    {
       "label": "FAQ",
       "href": "/en/faq"
     },
@@ -26,7 +30,7 @@
       "href": "/en/contact"
     },
     {
-      "label": "Support",
+      "label": "Members",
       "href": "/en/support"
     }
   ],
@@ -67,6 +71,10 @@
           {
             "label": "Get involved",
             "href": "/en/get-involved"
+          },
+          {
+            "label": "Members",
+            "href": "/en/support"
           },
           {
             "label": "FAQ",
