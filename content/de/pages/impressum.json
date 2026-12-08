@@ -11,7 +11,6 @@
       "badge": "",
       "title": "Impressum",
       "intro": "",
-      "image": "",
       "imageAlt": "",
       "color": "white",
       "_template": "pageHeader"
@@ -20,7 +19,7 @@
       "enabled": true,
       "badge": "",
       "heading": "",
-      "body": "## Angaben gemäß § 5 DDG\n\nSSV Potsdamer Str. e.V.\n\nPotsdamer Straße 63, 10785 Berlin\n\n## Vertreten durch\n\nDen Vorstand:\n\nMatteo Borgioli (Vorsitzender)\n\nVartan Arabi (Stellvertretender Vorsitzender)\n\nMia Gonzalez Hofmann (Kassenwartin)\n\nGioele Mastroianni (Stellvertretender Kassenwart)\n\n## Kontakt\n\nE-Mail: [info@ssvpotsdamerstr.de](mailto:info@ssvpotsdamerstr.de)\n\n## Registereintrag\n\nEintragung im Vereinsregister\n\nRegistergericht: Amtsgericht Charlottenburg\n\nRegisternummer: VR 41632\n\n## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV\n\nMatteo Borgioli, Anschrift wie oben\n",
+      "body": "## Angaben gemäß § 5 DDG\n\nSSV Potsdamer str. e.V.\n\nPotsdamer Straße 63, 10785 Berlin\n\n## Vertreten durch\n\nDen Vorstand:\n\n* Matteo Borgioli (Vorsitzender)\n* Vartan Arabian (stellvertretender Vorsitzender)\n* Mia Gonzalez Hofmann (Kassenwartin)\n* Gioele Mastroianni (stellvertretender Kassenwart)\n\nDer Verein wird gerichtlich und außergerichtlich durch die Mehrheit der Vorstandsmitglieder vertreten.\n\n## Kontakt\n\nE-Mail: [info@ssvpotsdamerstr.de](mailto:info@ssvpotsdamerstr.de)\n\nKontaktformular: [ssvpotsdamerstr.de/kontakt](/kontakt)\n\n## Registereintrag\n\nEintragung im Vereinsregister\n\nRegistergericht: Amtsgericht Charlottenburg\n\nRegisternummer: VR 41632 B\n\n## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV\n\nMatteo Borgioli, Potsdamer Straße 63, 10785 Berlin\n\n## Haftung für Inhalte\n\nWir erstellen die Inhalte dieser Website ehrenamtlich und mit Sorgfalt. Für die Richtigkeit, Vollständigkeit und Aktualität können wir trotzdem keine Gewähr übernehmen. Nach den allgemeinen Gesetzen sind wir für eigene Inhalte verantwortlich. Fremde Informationen, die wir nur übermitteln oder speichern, müssen wir nicht überwachen. Sobald wir von einer Rechtsverletzung erfahren, entfernen wir den betreffenden Inhalt umgehend.\n\n## Haftung für Links\n\nUnsere Website enthält Links zu externen Seiten (z. B. Instagram). Auf deren Inhalte haben wir keinen Einfluss; verantwortlich ist der jeweilige Anbieter. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar. Werden uns Rechtsverletzungen bekannt, entfernen wir den Link umgehend.\n\n## Urheberrecht\n\nTexte, Fotos und Grafiken auf dieser Website stammen, soweit nicht anders gekennzeichnet, vom SSV Potsdamer str. e.V. oder werden mit Erlaubnis der Rechteinhaber verwendet. Eine Weiterverwendung außerhalb der gesetzlichen Grenzen ist nur mit unserer Zustimmung erlaubt.\n",
       "width": "narrow",
       "color": "white",
       "_template": "richText"
