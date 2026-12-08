@@ -47,5 +47,28 @@ export default async function tina(req: VercelRequest, res: VercelResponse) {
     req.url = `/api/tina/${r}`;
   }
   res.setHeader('Content-Type', 'application/json');
-  return handler(req, res);
+
+  // Antwortet die Datenbank nicht, lieber nach 20 s eine verständliche
+  // JSON-Fehlermeldung schicken, als bei 30 s von Vercel abgebrochen zu werden
+  // (dann zeigt das CMS nur „Unexpected token '<' … is not valid JSON“).
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const timeout = new Promise<'timeout'>((resolve) => {
+    timer = setTimeout(() => resolve('timeout'), 20_000);
+  });
+  try {
+    const result = await Promise.race([handler(req, res).then(() => 'done' as const), timeout]);
+    if (result === 'timeout' && !res.headersSent) {
+      console.error('[tina] Zeitüberschreitung – ist die Upstash-Datenbank erreichbar?');
+      res.status(503).json({
+        errors: [{ message: 'Die CMS-Datenbank antwortet nicht (Upstash Redis). Bitte die technische Betreuung informieren.' }],
+      });
+    }
+  } catch (err: any) {
+    console.error('[tina]', err);
+    if (!res.headersSent) {
+      res.status(500).json({ errors: [{ message: `CMS-Serverfehler: ${err?.message || err}` }] });
+    }
+  } finally {
+    clearTimeout(timer);
+  }
 }
